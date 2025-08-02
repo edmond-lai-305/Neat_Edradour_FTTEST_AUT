@@ -1,0 +1,2 @@
+15:01:12	111	FAIL	MSG(Soundcheck Program not found)
+23:21:11	1111	FAIL	MSG(D:\Dixie_8L\2Mic\mi.wav not find)

@@ -1,0 +1,564 @@
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\Interop.SDriver.dll
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\ap_test.g.resources
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.Cache
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\ap_test.exe
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\ap_test.pdb
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\ap_test.exe.config
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\ap_test.exe.manifest
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\ap_test.application
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\ap_test.exe
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\ap_test.pdb
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\CmdShell.dll
+E:\C#\Dixie_AP2\FTTEST\bin\Debug\Interop.SDriver.dll
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csprojResolveAssemblyReference.cache
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\ap_test.exe.manifest
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\ap_test.application
+E:\C#\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.SuggestedBindingRedirects.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\DIXIE_TEST.csproj.CopyComplete
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\pythonRetryVer20241217\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\BouncyCastle.Cryptography.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Buffers.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Formats.Asn1.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Memory.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Numerics.Vectors.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.ValueTuple.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\BouncyCastle.Cryptography.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Buffers.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Formats.Asn1.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Memory.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Numerics.Vectors.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\System.ValueTuple.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+D:\My source code\SourceCode\A1T5\T5_NEW\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Buffers.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Formats.Asn1.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Memory.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.ValueTuple.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Buffers.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Formats.Asn1.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Memory.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.ValueTuple.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Buffers.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Formats.Asn1.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Memory.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.ValueTuple.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Buffers.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Formats.Asn1.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Memory.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\System.ValueTuple.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormMain.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FormSetting.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.FrmMsg.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.InputSn.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\FTTEST\obj\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\ap_test.exe.config
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\ap_test.application
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\ap_test.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\AdsClient.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\AdsClient.Winsock.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Buffers.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Formats.Asn1.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Memory.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.ValueTuple.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Buffers.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Formats.Asn1.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Memory.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\System.ValueTuple.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\DIXIE_TEST.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\DIXIE_TEST.csproj.ResolveComReference.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\ap_test.g.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\NEAT_HARRIS_AUDIO.FormMain.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\NEAT_HARRIS_AUDIO.FormSetting.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\NEAT_HARRIS_AUDIO.FrmMsg.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\NEAT_HARRIS_AUDIO.InputSn.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\DIXIE_TEST.Properties.Resources.resources
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\DIXIE_TEST.csproj.GenerateResource.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\DIXIE_TEST.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\ap_test.exe.manifest
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\ap_test.application
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\DIXIE_TEST.csproj.Up2Date
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\ap_test.exe
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\FTTEST\obj\Debug\ap_test.pdb

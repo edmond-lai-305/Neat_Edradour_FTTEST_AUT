@@ -1,0 +1,12 @@
+E:\C#\Dixie_AP2\PASS\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+E:\C#\Dixie_AP2\PASS\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+E:\C#\Dixie_AP2\PASS\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+E:\C#\Dixie_AP2\PASS\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csprojResolveAssemblyReference.cache
+E:\C#\Dixie_AP2\PASS\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+E:\C#\Dixie_AP2\PASS\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+E:\C#\Dixie_AP2\S_PASS\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+E:\C#\Dixie_AP2\S_PASS\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+E:\C#\Dixie_AP2\S_PASS\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+E:\C#\Dixie_AP2\S_PASS\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csprojResolveAssemblyReference.cache
+E:\C#\Dixie_AP2\S_PASS\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+E:\C#\Dixie_AP2\S_PASS\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

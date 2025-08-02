@@ -1,0 +1,1 @@
+07:42:30		FAIL	MSG(check tonal result fail:FAIL)

@@ -1,0 +1,3 @@
+true
+path=D:/VBCode/test/NEAT/FTTEST/FTTEST/bin/Debug/WriteEthMac/
+version:1.0.18

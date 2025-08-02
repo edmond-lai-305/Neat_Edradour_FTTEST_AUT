@@ -1,0 +1,265 @@
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CopyComplete
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\audio_v3_2024_1012_git_AllGood\audio_v3_2024_0819_git\audio\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CopyComplete
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\Dixie_AP2\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241120\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+D:\My source code\SourceCode\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\A1T5_Di_1_1_0_i 20241222\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\removeT5_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20241227\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Dixie\Code\MainCode20241218\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\UPH_T5_branch_20250123\A1T5_Di\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Harris\Code\Neat_Harris_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\AvtcExFunc.pdb
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\CommonDefine.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\CommonUtility.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Crc32.NET.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Newtonsoft.Json.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Renci.SshNet.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\CommonDefine.pdb
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Newtonsoft.Json.xml
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\Renci.SshNet.xml
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.AssemblyReference.cache
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.CoreCompileInputs.cache
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.csproj.Up2Date
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.dll
+C:\Users\cry30\Desktop\Neat\Endradour\code\Neat_Edradour_AudioStation\AvtcExFunc\obj\Debug\AvtcExFunc.pdb

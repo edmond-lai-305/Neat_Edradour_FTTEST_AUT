@@ -1,0 +1,690 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|c:\\users\\cry30\\desktop\\neat\\endradour\\code\\neat_edradour_audiostation\\fttest\\testprocess\\frq_mic_aut\\edradour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\testprocess\\frq_mic_aut\\edradour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\udfs\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\udfs\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\udfs\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\udfs\\api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\testprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\testprocess\\testprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\wba\\barra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\testprocess\\wba\\barra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\wba\\barra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\wba\\barra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\appconfig\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\appconfig\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\wba\\xm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\testprocess\\wba\\xm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\frq_mic_aut\\dixie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\testprocess\\frq_mic_aut\\dixie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\properties\\datasources\\system.data.datatable.datasource||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\properties\\datasources\\system.data.datatable.datasource||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\class\\classfileio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\class\\classfileio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\appconfig\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\appconfig\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\web references\\webreference\\reference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\web references\\webreference\\reference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\sdriver\\sdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\sdriver\\sdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8371F42C-E352-448F-B3F3-5F51BEFF9873}|AvtcExFunc\\AvtcExFunc.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\avtcexfunc\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8371F42C-E352-448F-B3F3-5F51BEFF9873}|AvtcExFunc\\AvtcExFunc.csproj|solutionrelative:avtcexfunc\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\connected services\\servicereference1\\avtc_webservice.wsdl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\connected services\\servicereference1\\avtc_webservice.wsdl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\fga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\fga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\connected services\\servicereference1\\avtc_webservice.wsdl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\connected services\\servicereference1\\avtc_webservice.wsdl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\inputsn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\NEAT_HARRIS_AUDIO.csproj|solutionrelative:fttest\\inputsn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\sdriver\\sdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\sdriver\\sdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\frq_mic_aut\\dixie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\frq_mic_aut\\dixie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\wba\\xm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\wba\\xm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\fud\\cardhu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\fud\\cardhu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\fud\\arran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\fud\\arran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\udfs\\udf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\udfs\\udf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\fud\\barra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\fud\\barra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\testprocess\\wba\\tw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\testprocess\\wba\\tw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\fttest\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EB04EE4-BC08-4ED5-8A90-1E063288FC42}|FTTEST\\DIXIE_TEST.csproj|solutionrelative:fttest\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "xm.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\xm.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\WBA\\xm.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\xm.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\WBA\\xm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAIAzwEAAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T01:27:23.231Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Barra.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "ViewState": "AgIAACUHAAAAAAAAAAAuwCwHAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T04:32:13.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestProcess.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\TestProcess.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\TestProcess.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\TestProcess.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\TestProcess.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T07:16:26.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "System.Data.DataTable.datasource",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\DataSources\\System.Data.DataTable.datasource",
+              "RelativeDocumentMoniker": "FTTEST\\Properties\\DataSources\\System.Data.DataTable.datasource",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\DataSources\\System.Data.DataTable.datasource",
+              "RelativeToolTip": "FTTEST\\Properties\\DataSources\\System.Data.DataTable.datasource",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-06-16T07:10:49.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClassFileIO.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Class\\ClassFileIO.cs",
+              "RelativeDocumentMoniker": "FTTEST\\Class\\ClassFileIO.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Class\\ClassFileIO.cs",
+              "RelativeToolTip": "FTTEST\\Class\\ClassFileIO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T07:05:05.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "FTTEST\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "FTTEST\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAB4wCUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T01:56:16.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FormMain.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs",
+              "RelativeToolTip": "FTTEST\\FormMain.cs",
+              "ViewState": "AgIAAGQCAAAAAAAAAAA3wHkCAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:16:45.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dixie.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "ViewState": "AgIAAPIBAAAAAAAAAAAMwPYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T01:41:11.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormMain.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FormMain.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "FTTEST\\FormMain.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T00:54:17.124Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GlobalConfig.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\AppConfig\\GlobalConfig.cs",
+              "RelativeDocumentMoniker": "FTTEST\\AppConfig\\GlobalConfig.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\AppConfig\\GlobalConfig.cs",
+              "RelativeToolTip": "FTTEST\\AppConfig\\GlobalConfig.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAHYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T07:05:03.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "FTTEST\\Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\Settings.settings",
+              "RelativeToolTip": "FTTEST\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-06-16T04:17:46.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "FTTEST\\Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\Settings.settings",
+              "RelativeToolTip": "FTTEST\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-03-05T06:23:53.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GlobalConfig.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\AppConfig\\GlobalConfig.cs",
+              "RelativeDocumentMoniker": "FTTEST\\AppConfig\\GlobalConfig.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\AppConfig\\GlobalConfig.cs",
+              "RelativeToolTip": "FTTEST\\AppConfig\\GlobalConfig.cs",
+              "ViewState": "AgIAAH0DAAAAAAAAAAAlwIkDAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:40:22.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AVTC_webservice.wsdl",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "RelativeDocumentMoniker": "FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "RelativeToolTip": "FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAiwFoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003504|",
+              "WhenOpened": "2025-03-25T02:47:47.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FormMain.Designer.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.Designer.cs",
+              "RelativeToolTip": "FTTEST\\FormMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T03:25:53.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\AvtcExFunc\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AvtcExFunc\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\AvtcExFunc\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "AvtcExFunc\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T01:50:45.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FormMain.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs",
+              "RelativeToolTip": "FTTEST\\FormMain.cs",
+              "ViewState": "AgIAALkCAAAAAAAAAAAewMMCAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:35:05.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SDriver.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\SDriver\\SDriver.cs",
+              "RelativeDocumentMoniker": "FTTEST\\SDriver\\SDriver.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\SDriver\\SDriver.cs",
+              "RelativeToolTip": "FTTEST\\SDriver\\SDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T03:25:52.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Reference.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Web References\\WebReference\\Reference.cs",
+              "RelativeDocumentMoniker": "FTTEST\\Web References\\WebReference\\Reference.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Web References\\WebReference\\Reference.cs",
+              "RelativeToolTip": "FTTEST\\Web References\\WebReference\\Reference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T07:04:54.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "API.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\UDFs\\API.cs",
+              "RelativeDocumentMoniker": "FTTEST\\UDFs\\API.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\UDFs\\API.cs",
+              "RelativeToolTip": "FTTEST\\UDFs\\API.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAewG8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T03:20:59.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edradour.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FRQ_MIC_AUT\\Edradour.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\FRQ_MIC_AUT\\Edradour.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FRQ_MIC_AUT\\Edradour.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\FRQ_MIC_AUT\\Edradour.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T02:21:56.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FGA.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FGA.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FGA.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FGA.cs",
+              "RelativeToolTip": "FTTEST\\FGA.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAMwH4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:31:26.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SDriver.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\SDriver\\SDriver.cs",
+              "RelativeDocumentMoniker": "FTTEST\\SDriver\\SDriver.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\SDriver\\SDriver.cs",
+              "RelativeToolTip": "FTTEST\\SDriver\\SDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T02:21:21.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "API.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\UDFs\\API.cs",
+              "RelativeDocumentMoniker": "FTTEST\\UDFs\\API.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\UDFs\\API.cs",
+              "RelativeToolTip": "FTTEST\\UDFs\\API.cs",
+              "ViewState": "AgIAAAQJAAAAAAAAAAAewAwJAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T03:01:41.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AVTC_webservice.wsdl",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "RelativeDocumentMoniker": "FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "RelativeToolTip": "FTTEST\\Connected Services\\ServiceReference1\\AVTC_webservice.wsdl",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAiwFoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003504|",
+              "WhenOpened": "2025-02-11T08:46:21.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InputSn.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\InputSn.cs",
+              "RelativeDocumentMoniker": "FTTEST\\InputSn.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\InputSn.cs",
+              "RelativeToolTip": "FTTEST\\InputSn.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAMwBMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T01:19:23.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormMain.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FormMain.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Harris\\Code\\Neat_Harris_AudioStation\\FTTEST\\FormMain.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "..\\..\\..\\Harris\\Code\\Neat_Harris_AudioStation\\FTTEST\\FormMain.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:35:05.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "FTTEST\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "FTTEST\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:24:17.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Dixie.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\FRQ_MIC_AUT\\Dixie.cs",
+              "ViewState": "AgIAAFAJAAAAAAAAAAAEwFwJAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T01:59:06.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Barra.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\WBA\\Barra.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAlwB8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T01:06:55.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "xm.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\xm.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\WBA\\xm.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\xm.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\WBA\\xm.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAlwEUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:35:05.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Cardhu.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FUD\\Cardhu.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\FUD\\Cardhu.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FUD\\Cardhu.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\FUD\\Cardhu.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAEwCcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T01:52:35.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Arran.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FUD\\Arran.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\FUD\\Arran.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FUD\\Arran.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\FUD\\Arran.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T02:00:37.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Barra.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FUD\\Barra.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\FUD\\Barra.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\FUD\\Barra.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\FUD\\Barra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T02:00:42.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UDF.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\UDFs\\UDF.cs",
+              "RelativeDocumentMoniker": "FTTEST\\UDFs\\UDF.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\UDFs\\UDF.cs",
+              "RelativeToolTip": "FTTEST\\UDFs\\UDF.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAADwv0IAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T01:25:53.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "tw.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\tw.cs",
+              "RelativeDocumentMoniker": "FTTEST\\TestProcess\\WBA\\tw.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\TestProcess\\WBA\\tw.cs",
+              "RelativeToolTip": "FTTEST\\TestProcess\\WBA\\tw.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwBAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T02:00:57.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "FTTEST\\FormMain.Designer.cs",
+              "ToolTip": "C:\\Users\\cry30\\Desktop\\Neat\\Endradour\\code\\Neat_Edradour_AudioStation\\FTTEST\\FormMain.Designer.cs",
+              "RelativeToolTip": "FTTEST\\FormMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T06:35:05.619Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1266,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1431,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{08a1bf1d-7967-4afc-8253-1790862ab8c9}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
